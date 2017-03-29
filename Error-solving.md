@@ -1,4 +1,7 @@
 # Common errors
+
+Please make sure you have the appropriate QT version: [https://download.qt.io/archive/qt/5.3/5.3.2/](https://download.qt.io/archive/qt/5.3/5.3.2/)
+
 ## OSX
 > Project ERROR: Xcode not set up properly. You may need to confirm the license agreement by running /usr/bin/xcodebuild
 
