@@ -10,7 +10,7 @@ All development efforts before 1.0 release should focus on stability and install
 - Create installers for OS X, Linux and Windows
 - Create application documentation and manual
 - Create website for non-developers. Examples:
-    - [Bokken](http://www.bokken.re)
+    - [Bokken](http://bokken.re)
     - [Radare](http://www.radare.org)
     - [x64dbg](http://x64dbg.com)
 
