@@ -15,3 +15,7 @@ Try this:
 `sed -i '' 's/10.8//' ~/Qt5.3.2/5.3/clang_64/mkspecs/qdevice.pri`
 
 Source: [http://stackoverflow.com/questions/26320677/error-could-not-resolve-sdk-path-for-macosx10-8](http://stackoverflow.com/questions/26320677/error-could-not-resolve-sdk-path-for-macosx10-8)
+
+> Project ERROR: Unknown module(s) in QT: webkitwidgets webkit
+
+Install the correct QT version (5.3, link at the top of this page)
