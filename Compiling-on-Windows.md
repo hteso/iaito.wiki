@@ -31,3 +31,5 @@ Iaito.exe
 ```
 
 This should open the GUI. Typing `?d call` in the command bar should show you `calls a subroutine, push eip into the stack (esp)`.
+
+![windows screenshot](https://i.imgur.com/BPKSSZY.png)
