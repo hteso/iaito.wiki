@@ -19,3 +19,7 @@ Source: [http://stackoverflow.com/questions/26320677/error-could-not-resolve-sdk
 > Project ERROR: Unknown module(s) in QT: webkitwidgets webkit
 
 Install the correct QT version (5.3, link at the top of this page)
+
+## Windows
+
+See [Compiling on Windows](https://github.com/hteso/iaito/wiki/Compiling-on-Windows).
