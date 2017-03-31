@@ -1,3 +1,7 @@
+## Cloning the project
+
+Make sure that when cloning the project you use `git clone --recurse-submodules` or run `git submodule init` and `git submodule update` to clone the [iaito_win32](https://github.com/mrexodia/iaito_win32) submodule.
+
 ## Setting up Qt 5.3.2
 
 It is advised to use [Qt 5.3.2](https://download.qt.io/archive/qt/5.3/5.3.2) to compile on Windows. Install one of the packages (MinGW or MSVC) before you start.
