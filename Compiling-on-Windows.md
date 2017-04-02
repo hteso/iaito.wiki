@@ -4,7 +4,7 @@ Make sure that when cloning the project you use `git clone --recurse-submodules`
 
 ## Setting up Qt 5.3.2
 
-It is advised to use [Qt 5.3.2](https://download.qt.io/archive/qt/5.3/5.3.2) to compile on Windows. Install one of the packages (MinGW or MSVC) before you start.
+It is advised to use [Qt 5.3.2](https://download.qt.io/archive/qt/5.3/5.3.2) to compile on Windows. Install one of the packages (MinGW or MSVC) before you start. If you want to use a different Qt version, make sure to change the commands below accordingly.
 
 ## Building with Qt Creator
 
@@ -21,7 +21,40 @@ cd build-msvc2013
 qmake -spec win32-msvc2013 -tp vc ../src
 ```
 
-You can now open `Iaito.vcxproj` in whatever Visual Studio 2013.
+You can now open `Iaito.sln` in Visual Studio 2013 to compile.
+
+## Building with CMake
+
+In the project root, run:
+
+```batch
+set CMAKE_PREFIX_PATH=c:\Qt\qt-5.3.2-msvc2013-x86\5.3\msvc2013\lib\cmake
+mkdir build-cmake
+cd build-cmake
+cmake-gui ../src
+```
+
+Click `Configure` and select `Visual Studio 12 2013` from the list. After configuration is done, click `Generate` and you can open `Iaito.sln` to compile the code as usual.
+
+## Deploying Iaito
+
+You can use the following commands to deploy a standalone version of Iaito for your friends (assuming you have copied `iaito.exe` to a new empty directory and opened a terminal there).
+
+```batch
+set PATH=%PATH%;c:\Qt\qt-5.3.2-msvc2013-x86\5.3\msvc2013\bin
+windeployqt iaito.exe
+```
+
+After this you will need to add the following files next to `iaito.exe` (they can usually be found in your system directories, OpenSSL binaries can be found [here](https://slproweb.com/products/Win32OpenSSL.html):
+
+```
+libeay32.dll
+ssleay32.dll
+MSVCP120.dll
+MSVCR120.dll
+```
+
+After that you have to extract the [recommended radare2 version](https://github.com/mrexodia/iaito_win32/releases) (`radare2-w32-1.4.0-git-XXXXXXX.zip`) in this directory so that you have `iaito.exe` and `libr_core.dll` next to each other.
 
 ## Running Iaito
 
