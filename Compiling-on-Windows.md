@@ -21,7 +21,7 @@ cd build-msvc2013
 qmake -spec win32-msvc2013 -tp vc ../src
 ```
 
-You can now open `iaito.vcxproj` in Visual Studio 2013 to compile.
+You can now open `iaito.vcxproj` in Visual Studio 2013 to compile. **This method does not appear to work on the 64-bit version. Use CMake instead.**
 
 ## Building with CMake
 
