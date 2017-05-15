@@ -4,7 +4,7 @@ Make sure that when cloning the project you use `git clone --recurse-submodules`
 
 ## Setting up Qt 5.6.2
 
-It is advised to use [Qt 5.6](https://download.qt.io/archive/qt/5.6/5.6.2) to compile on Windows. Install one of the packages (MinGW or MSVC) before you start. If you want to use a different Qt version, make sure to change the commands below accordingly.
+It is advised to use [Qt 5.6.2](https://download.qt.io/archive/qt/5.6/5.6.2) to compile on Windows. Install one of the packages (MinGW or MSVC) before you start. If you want to use a different Qt version, make sure to change the commands below accordingly.
 
 ## Building with Qt Creator
 
