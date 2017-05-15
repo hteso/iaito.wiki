@@ -2,9 +2,9 @@
 
 Make sure that when cloning the project you use `git clone --recurse-submodules` or run `git submodule init` and `git submodule update` to clone the [iaito_win32](https://github.com/mrexodia/iaito_win32) submodule.
 
-## Setting up Qt 5.3.2
+## Setting up Qt 5.6.2
 
-It is advised to use [Qt 5.3.2](https://download.qt.io/archive/qt/5.3/5.3.2) to compile on Windows. Install one of the packages (MinGW or MSVC) before you start. If you want to use a different Qt version, make sure to change the commands below accordingly.
+It is advised to use [Qt 5.6](https://download.qt.io/archive/qt/5.6/5.6.2) to compile on Windows. Install one of the packages (MinGW or MSVC) before you start. If you want to use a different Qt version, make sure to change the commands below accordingly.
 
 ## Building with Qt Creator
 
@@ -15,7 +15,7 @@ See [Adding Kits](http://doc.qt.io/qtcreator/creator-targets.html) for documenta
 To build with Visual Studio run the following commands from the Iaito root:
 
 ```batch
-set PATH=%PATH%;c:\Qt\qt-5.3.2-msvc2013-x86\5.3\msvc2013\bin
+set PATH=%PATH%;c:\Qt\qt-5.6.2-msvc2013-x86\5.6\msvc2013\bin
 mkdir build-msvc2013
 cd build-msvc2013
 qmake -spec win32-msvc2013 -tp vc ../src
@@ -28,7 +28,7 @@ You can now open `iaito.vcxproj` in Visual Studio 2013 to compile. **This method
 In the project root, run:
 
 ```batch
-set CMAKE_PREFIX_PATH=c:\Qt\qt-5.3.2-msvc2013-x86\5.3\msvc2013\lib\cmake
+set CMAKE_PREFIX_PATH=c:\Qt\qt-5.6.2-msvc2013-x86\5.6\msvc2013\lib\cmake
 mkdir build-cmake
 cd build-cmake
 cmake-gui ../src
@@ -41,7 +41,7 @@ Click `Configure` and select `Visual Studio 12 2013` from the list. After config
 You can use the following commands to deploy a standalone version of Iaito for your friends (assuming you have copied `iaito.exe` to a new empty directory and opened a terminal there).
 
 ```batch
-set PATH=%PATH%;c:\Qt\qt-5.3.2-msvc2013-x86\5.3\msvc2013\bin
+set PATH=%PATH%;c:\Qt\qt-5.6.2-msvc2013-x86\5.6\msvc2013\bin
 windeployqt iaito.exe
 ```
 
@@ -61,8 +61,8 @@ After that you have to extract the [recommended radare2 version](https://github.
 To run you have to execute `Iaito.exe` from the folder that contains `radare2.exe` (**make sure to use the [same version](https://github.com/mrexodia/iaito_win32/releases) you used to compile!**):
 
 ```batch
-set PATH=%PATH%;c:\Qt\qt-5.3.2-msvc2013-x86\5.3\msvc2013\bin
-set PATH=%PATH%;c:\CodeBlocks\iaito\build-Iaito-Desktop_Qt_5_3_2_MSVC2013_32bit-Debug\debug
+set PATH=%PATH%;c:\Qt\qt-5.6.2-msvc2013-x86\5.6\msvc2013\bin
+set PATH=%PATH%;c:\CodeBlocks\iaito\build-Iaito-Desktop_Qt_5_6_2_MSVC2013_32bit-Debug\debug
 cd c:\radare2-w32-1.4.0-git
 Iaito.exe
 ```
