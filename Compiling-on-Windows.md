@@ -38,6 +38,8 @@ Click `Configure` and select `Visual Studio 12 2013` from the list. After config
 
 ## Deploying Iaito
 
+**These steps are required to get iaito.exe to run.**
+
 You can use the following commands to deploy a standalone version of Iaito for your friends (assuming you have copied `iaito.exe` to a new empty directory and opened a terminal there).
 
 ```batch
@@ -54,7 +56,7 @@ MSVCP120.dll
 MSVCR120.dll
 ```
 
-After that you have to extract the [recommended radare2 version](https://github.com/mrexodia/iaito_win32/releases) (`radare2-w32-1.4.0-git-XXXXXXX.zip`) in this directory so that you have `iaito.exe` and `libr_core.dll` next to each other.
+After that you have to extract the [recommended radare2 version](https://github.com/mrexodia/iaito_win32/releases) (`radare2-w32-XXXXXX.zip`) in this directory so that you have `iaito.exe` and `libr_core.dll` next to each other.
 
 ## Running Iaito
 
