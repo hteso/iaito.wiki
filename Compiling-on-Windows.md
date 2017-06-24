@@ -10,11 +10,11 @@ It is advised to use [Qt 5.6.2](https://download.qt.io/archive/qt/5.6/5.6.2) to 
 
 There are two main methods to build Iaito. Choose the one you prefer.
 
-### Building with Qt Creator
+#### Building with Qt Creator
 
 See [Adding Kits](http://doc.qt.io/qtcreator/creator-targets.html) for documentation on how to setup Qt kits (this works for both MinGW and MSVC). Once you have set up a kit simply open `Iaito.pro`, select a kit and compile.
 
-### Building with CMake
+#### Building with CMake
 
 In the project root, run:
 
