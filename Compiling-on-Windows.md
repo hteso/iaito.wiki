@@ -6,11 +6,15 @@ Make sure that when cloning the project you use `git clone --recurse-submodules`
 
 It is advised to use [Qt 5.6.2](https://download.qt.io/archive/qt/5.6/5.6.2) to compile on Windows. Install one of the packages (MinGW or MSVC) before you start. If you want to use a different Qt version, make sure to change the commands below accordingly.
 
-## Building with Qt Creator
+## Building Iaito
+
+There are two main methods to build Iaito. Choose the one you prefer.
+
+### Building with Qt Creator
 
 See [Adding Kits](http://doc.qt.io/qtcreator/creator-targets.html) for documentation on how to setup Qt kits (this works for both MinGW and MSVC). Once you have set up a kit simply open `Iaito.pro`, select a kit and compile.
 
-## Building with CMake
+### Building with CMake
 
 In the project root, run:
 
