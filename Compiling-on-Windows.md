@@ -47,7 +47,7 @@ MSVCP120.dll
 MSVCR120.dll
 ```
 
-After that you have to extract the [recommended radare2 version](https://github.com/mrexodia/iaito_win32/releases) (`radare2-w32-XXXXXX.zip`) in this directory so that you have `iaito.exe` and `libr_core.dll` next to each other.
+After that you have to extract the [recommended radare2 version](https://github.com/mrexodia/iaito_win32/releases/latest) (`radare2-XXXXXX.zip`) in this directory so that you have `iaito.exe` and `libr_core.dll` next to each other.
 
 Starting `iaito.exe` should open the GUI. Typing `?d call` in the command bar should show you:
 
