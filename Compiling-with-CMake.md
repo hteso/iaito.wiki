@@ -41,5 +41,6 @@ CMake Error at /usr/lib/x86_64-linux-gnu/cmake/Qt5/Qt5Config.cmake:26 (find_pack
 
 If that is the case, double check that Qt 5.6 is installed correctly and contains all required components. Locate its prefix (a directory containing bin/, lib/, include/, etc.) and specify it to CMake using `CMAKE_PREFIX_PATH` in the above process, e.g.:
 ```
+rm CMakeCache.txt # the cache may be polluted with unwanted libraries found before
 cmake -DCMAKE_PREFIX_PATH=/opt/Qt/5.6/gcc_64 ..
 ```
